@@ -48,3 +48,11 @@ Groundwork on `dnd-tree-view` to add support for tagging drag'n'drop events with
  * Updated all Superpowers dependencies: we're now running TypeScript 1.7!
  * [Better command line behavior for `node server ...` with `yargs`](https://twitter.com/SuperpowersDev/status/689640710287572993)
  * [Updated the roadmap for v1.0 and beyond](http://docs.superpowers-html5.com/en/development/roadmap)
+
+## Help wanted!
+
+We have created lots of issues in the various repositories. We'd love your help so if something tickles your fancy, comment and ask for guidance if needed. We're happy to help.
+
+ * https://github.com/superpowers/superpowers/issues
+ * https://github.com/superpowers/superpowers-game/issues
+ * https://github.com/superpowers/superpowers-common-plugins/issues
