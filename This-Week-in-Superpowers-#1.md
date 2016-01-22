@@ -4,7 +4,7 @@ Covering the week of 2016-01-15 to 2016-01-21. Welcome to our first edition of T
 
  * Metylene released [Ninja Conquete](http://game.metylene.xyz/ninja/)
  * Harraps released [SuperPower Chess](http://harraps.itch.io/superpower-chess)
- * Crazyrems is [working on a Taxi Cab game](https://twitter.com/Crazyrems/status/689252161662922754) for One Game A Month (and recently released [Quest Giver](http://crazyrems.itch.io/quest-giver))
+ * Crazyrems is [working on a Taxi Cab game](https://twitter.com/Crazyrems/status/689252161662922754) for [1GAM](http://www.onegameamonth.com/) (and recently released [Quest Giver](http://crazyrems.itch.io/quest-giver))
  * Bokopi has [started a Monopoly game project](https://twitter.com/bokopii/status/689490165593718785)
  * Antca has created a repository for his [npm plugin for Superpowers Game](https://github.com/antca/superpowers-package-manager-plugin)
  * Antarka has started [a series of video tutorials in French](https://www.youtube.com/playlist?list=PL6ycD1HHwqF8u1SCN1D-hqJS9CmrXm7AA)
