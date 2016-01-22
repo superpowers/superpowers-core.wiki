@@ -9,6 +9,6 @@ For general Superpowers help, check out the documentation at http://docs.superpo
  * [Translating Superpowers](http://docs.superpowers-html5.com/en/development/translating-superpowers)
  * [Extending Superpowers](http://docs.superpowers-html5.com/en/development/extending-superpowers)
 
-## Weekly progress reports
+## This Week in Superpowers!
 
- * None yet!
+ * [[This Week in Superpowers #1]] — 2016-01-21
