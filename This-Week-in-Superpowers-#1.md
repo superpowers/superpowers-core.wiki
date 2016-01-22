@@ -1,5 +1,3 @@
-# This Week in Superpowers #1
-
 Covering the week of 2016-01-15 to 2016-01-21. Welcome to our first edition of This Week in Superpowers, a weekly report about what's happening in the community!
 
 ## Community news
