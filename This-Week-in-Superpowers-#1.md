@@ -25,7 +25,7 @@ We'll move the various development pages from the user documentation to the wiki
 
 ## Open source asset packs
 
-New repository is at https://github.com/sparklinlabs, asset packs are now CC0-licensed!
+New repository is at https://github.com/sparklinlabs/superpowers-asset-packs, asset packs are now CC0-licensed!
 
 ![](https://raw.githubusercontent.com/sparklinlabs/superpowers-asset-packs/master/western-fps-2d/preview.png)
 
