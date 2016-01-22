@@ -3,7 +3,7 @@ Covering the week of 2016-01-15 to 2016-01-21.
 ![](http://i.imgur.com/4tUW139.png)
 
 **Welcome to our first edition of This Week in Superpowers**, a weekly report about what's happening in the community! 
-Superpowers is [an open source HTML5 2D+3D game maker](http://superpowers-html5.com/) featuring real-time collaboration and incredibly extensibility.
+Superpowers is [an open source HTML5 2D+3D game maker](http://superpowers-html5.com/) featuring real-time collaboration and incredible extensibility.
 
 ## Community news
 
