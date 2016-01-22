@@ -33,9 +33,9 @@ New repository is at https://github.com/sparklinlabs, asset packs are now CC0-li
 
 Groundwork on `dnd-tree-view` to add support for tagging drag'n'drop events with metadata when dragging nodes outside of a tree view, as well as handling foreign objects being dragged into a tree view:
 
- * https://github.com/sparklinlabs/dnd-tree-view/commit/4374cd9a4749f63805fc9861327b1680e36186fe
- * https://github.com/superpowers/superpowers/commit/6653fbc5b864d90963680ab407f47126155cf97c
- * https://github.com/superpowers/superpowers-game/commit/769ab3a45193e1e784d069f163193535769e94f4
+ * [Work on dnd-tree-view itself](https://github.com/sparklinlabs/dnd-tree-view/commit/4374cd9a4749f63805fc9861327b1680e36186fe)
+ * [Updating `superpowers`](https://github.com/superpowers/superpowers/commit/6653fbc5b864d90963680ab407f47126155cf97c)
+ * [Updating `superpowers-game`](https://github.com/superpowers/superpowers-game/commit/769ab3a45193e1e784d069f163193535769e94f4)
 
 ## Pull requests and other development news
 
