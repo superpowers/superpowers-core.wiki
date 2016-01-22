@@ -24,7 +24,7 @@ Great news: We got entirely automated builds with Travis ([.travis.yml](https://
 ## Developers documentation
 
  * The first version of the ["Extending Superpowers" page](http://docs.superpowers-html5.com/en/development/extending-superpowers) is now complete!
- * The new [development wiki](https://travis-ci.org/superpowers/superpowers-launcher/builds/103131460) has been created. 
+ * The new [development wiki](https://github.com/superpowers/superpowers/wiki) has been created. 
 
 We'll move the various development pages from the user documentation to the wiki.
 
