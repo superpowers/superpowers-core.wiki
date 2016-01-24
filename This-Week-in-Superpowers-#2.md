@@ -8,6 +8,7 @@ Superpowers is [an open source HTML5 2D+3D game maker](http://superpowers-html5.
 ## Community news
 
  * Panda Owl released [Blackjack](https://twitter.com/thepandaowl/status/691025656574902272) ([Play](http://gamejolt.com/games/blackjack/121212))
+ * Anatagawa built a [Flappy Bird clone](http://game.anatagawa.fr/superpowers/Flappy/)
  * Michael Savchuk is [working on a 3D boat game](https://twitter.com/ThePixelRobin/status/689500247194660865)
  * ...
 
