@@ -9,7 +9,8 @@ Superpowers is [an open source HTML5 2D+3D game maker](http://superpowers-html5.
 
  * Panda Owl released [Blackjack](https://twitter.com/thepandaowl/status/691025656574902272) ([Play](http://gamejolt.com/games/blackjack/121212))
  * Anatagawa built a [Flappy Bird clone](http://game.anatagawa.fr/superpowers/Flappy/)
- * Michael Savchuk is [working on a 3D boat game](https://twitter.com/ThePixelRobin/status/689500247194660865)
+ * Michael Savchuk is [working on a 3D boat game](https://twitter.com/ThePixelRobin/status/689500247194660865) with [a 3D tileset](https://twitter.com/ThePixelRobin/status/691726594440720384)
+ * Luke Lan Faust is working on [a 3D rhythm game](https://twitter.com/LukeLanFaust/status/691719980220481536)
  * Sparklin Labs [will be at La Cantine in Brest on February 18th](http://www.lacantine-brest.net/event/table-ronde-demo-autour-de-superpowers/) for talks and demos
  * ...
 
