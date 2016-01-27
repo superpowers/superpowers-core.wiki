@@ -12,6 +12,7 @@ Superpowers is [an open source HTML5 2D+3D game maker](http://superpowers-html5.
  * Michael Savchuk is [working on a 3D boat game](https://twitter.com/ThePixelRobin/status/689500247194660865) with [a 3D tileset](https://twitter.com/ThePixelRobin/status/691726594440720384)
  * Luke Lan Faust is working on [a 3D rhythm game](https://twitter.com/LukeLanFaust/status/691719980220481536)
  * Sparklin Labs [will be at La Cantine in Brest on February 18th](http://www.lacantine-brest.net/event/table-ronde-demo-autour-de-superpowers/) for talks and demos
+ * Arubinu made [a full-blown Sokoban game](http://arubinu.free.fr/sokoban/) ([source code](https://github.com/Arubinu/Superpowers-Sokoban))
  * ...
 
 ## Drag'n'drop assets right into a scene!
