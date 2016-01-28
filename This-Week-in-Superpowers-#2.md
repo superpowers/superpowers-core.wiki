@@ -24,7 +24,7 @@ Superpowers is [an open source HTML5 2D+3D game maker](http://superpowers-html5.
 
 The redesigned stand-alone launcher has gained [internationalization support](https://github.com/superpowers/superpowers-launcher/commit/fa771bee6463ce93544bfc9403fc599134ec1740) and [a resizable sidebar](https://github.com/superpowers/superpowers-launcher/commit/de179d10ba47cd9adbf1f32f77b14c9f65488c6f).
 
-Support for managing your favorite servers is well on its way and should appear in the repository soon.
+Support for [managing your favorite servers](https://github.com/superpowers/superpowers-launcher/commit/b33f45242b67a3a2662506383d0f6138a4b8a149) is just landed too. It should be used together [with a server running the `new-launcher` branch](https://github.com/superpowers/superpowers/tree/new-launcher).
 
 ## Pull requests and other development news
 
