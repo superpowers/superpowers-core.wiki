@@ -18,7 +18,7 @@ Superpowers is [an open source HTML5 2D+3D game maker](http://superpowers-html5.
 
 ## Drag'n'drop assets right into a scene!
 
-![](http://i.imgur.com/Bw7g62m.gif)
+![](http://i.imgur.com/Iq3NJZL.gif)
 
 ## Redesigned launcher work
 
