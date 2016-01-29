@@ -1,0 +1,27 @@
+Covering the week of 2016-01-29 to 2016-03-04.
+
+![](http://i.imgur.com/4tUW139.png)
+
+**This Week in Superpowers** is a weekly report about what's happening in the community!  
+Superpowers is [an open source HTML5 2D+3D game maker](http://superpowers-html5.com/) featuring real-time collaboration and incredible extensibility.
+
+## Community news
+
+ * @TheSoozesayer is working on [a 2D top-down game with procedurally generated dungeons](https://twitter.com/TheSoozesayer/status/692879933899612160/photo/1)
+ * ...
+
+## ...
+
+...
+
+## Pull requests and other development news
+
+ * ...
+
+## Help wanted! ^_^
+
+There are lots of issues in the various repositories for planned features or bugs to fix. We'd love your help so if something tickles your fancy, comment and ask for guidance if needed. We'll be happy to get you up to speed!
+
+ * https://github.com/superpowers/superpowers/issues
+ * https://github.com/superpowers/superpowers-game/issues
+ * https://github.com/superpowers/superpowers-common-plugins/issues
