@@ -8,7 +8,7 @@ Superpowers is [an open source HTML5 2D+3D game maker](http://superpowers-html5.
 ## Community news
 
  * @TheSoozesayer is working on [a 2D top-down game with procedurally generated dungeons](https://twitter.com/TheSoozesayer/status/692879933899612160/photo/1)
- * ...
+ * @Crazyrems released [Taxdri, a 3D taxi driving game](https://crazyrems.itch.io/taxdri)
 
 ## ...
 
