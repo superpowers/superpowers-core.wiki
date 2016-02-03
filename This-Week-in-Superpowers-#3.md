@@ -7,6 +7,9 @@ Superpowers is [an open source HTML5 2D+3D game maker](http://superpowers-html5.
 
 ## Community news
 
+ * The Global Game Jam happened.
+  * Sparklin Labs and friends released [Lumberjack Jacques and the Ritual of Doom](http://sparklinlabs.itch.io/lumberjack)
+  * (others?)
  * @TheSoozesayer is working on [a 2D top-down game with procedurally generated dungeons](https://twitter.com/TheSoozesayer/status/692879933899612160/photo/1)
  * @Crazyrems released [Taxdri, a 3D taxi driving game](https://crazyrems.itch.io/taxdri)
  * @ZeAmateis has been [playing around with the tile map editor](https://twitter.com/ZeAmateis/status/694246274174996481) and @Sphax84's BDCraft textures
