@@ -11,7 +11,7 @@ Superpowers is [an open source HTML5 2D+3D game maker](http://superpowers-html5.
  * @Crazyrems released [Taxdri, a 3D taxi driving game](https://crazyrems.itch.io/taxdri)
  * @ZeAmateis has been [playing around with the tile map editor](https://twitter.com/ZeAmateis/status/694246274174996481) and @Sphax84's BDCraft textures
  * @Brawrdon is working on [Blip Blop, a mobile arcade game](https://twitter.com/Brawrdon/status/693154512970866688)
-
+ * Game from Scratch started [a Superpowers tutorial series](http://www.gamefromscratch.com/post/2016/02/01/Superpowers-Tutorial-Series-Part-One-Getting-Started.aspx)
 ## ...
 
 ...
