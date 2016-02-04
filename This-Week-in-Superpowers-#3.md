@@ -34,7 +34,7 @@ We spent the week end doing the Global Game Jam, giving us a great opportunity t
 
  * AgileJoshua submitted initial Swedish translations [for Superpowers](https://github.com/superpowers/superpowers/pull/100) and [Superpowers Game](https://github.com/superpowers/superpowers-game/pull/63)
  * FlorentPoujol fixed [the `data-path` server option being ignored](https://github.com/superpowers/superpowers/pull/91)
- * nounoursheureux [made sure newly-created folders aren't collapsed](https://github.com/superpowers/superpowers/pulls/nounoursheureux)
+ * nounoursheureux [made sure newly-created folders aren't collapsed](https://github.com/superpowers/superpowers/pull/94)
  * chrisbubernak [added a button for filtering the asset tree](https://github.com/superpowers/superpowers/pull/93) (being reviewed!)
  * AgileJoshua [has fixed multi-touch on iOS](https://github.com/superpowers/superpowers-game/pull/65) (being reviewed!)
  * felladrian [translated Superpowers Game in Brazilian Portuguese](https://github.com/superpowers/superpowers-game/pull/52)
