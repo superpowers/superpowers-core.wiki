@@ -9,5 +9,6 @@ For general Superpowers help, check out the [documentation](http://docs.superpow
 
 ## This Week in Superpowers!
 
+ * [[This Week in Superpowers #3]] — 2016-02-04
  * [[This Week in Superpowers #2]] — 2016-01-28
  * [[This Week in Superpowers #1]] — 2016-01-21
