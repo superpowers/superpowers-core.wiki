@@ -15,6 +15,7 @@ Superpowers is [an open source HTML5 2D+3D game maker](http://superpowers-html5.
  * ZeAmateis has been [playing around with the tile map editor](https://twitter.com/ZeAmateis/status/694246274174996481) and Sphax's BDCraft textures
  * Brawrdon is working on [Blip Blop, a mobile arcade game](https://twitter.com/Brawrdon/status/693154512970866688)
  * Phrawger and his team released [Catastrophic Breakdown](http://phrawger.itch.io/catastrophic-breakdown)
+ * TheTitim released [a top-down shooting game](http://blackpool.itch.io/shooter)
  * Game from Scratch started [a Superpowers tutorial series](http://www.gamefromscratch.com/post/2016/02/01/Superpowers-Tutorial-Series-Part-One-Getting-Started.aspx)
 
 ## Global Game Jam improvements
