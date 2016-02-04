@@ -41,6 +41,11 @@ We spent the week end doing the Global Game Jam, giving us a great opportunity t
 There are even more pull requests in the pipeline, we'll mention them next week when we've had the chance to review them.
 We're thrilled by the amount of contributions!
 
+In other news:
+
+ * Superpowers's dialog system was extracted into [its own repository](https://github.com/sparklinlabs/simple-dialogs) and [npm package](http://npmjs.com/package/simple-dialogs) ([demo](http://sparklinlabs.github.io/simple-dialogs/))
+ * In Superpowers Game, [a sprite's grid size will now automatically be setup on first upload](https://github.com/superpowers/superpowers-game/commit/6d9c661334dc841b41b6aa09b1116e1429a81054)
+
 ## Help wanted! ^_^
 
 There are lots of issues in the various repositories for planned features or bugs to fix. We'd love your help so if something tickles your fancy, comment and ask for guidance if needed. We'll be happy to get you up to speed!
