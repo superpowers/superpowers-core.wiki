@@ -18,6 +18,7 @@ Superpowers is [an open source HTML5 2D+3D game maker](http://superpowers-html5.
  * TheTitim released [a top-down shooting game](http://blackpool.itch.io/shooter)
  * Game from Scratch started [a Superpowers tutorial series](http://www.gamefromscratch.com/post/2016/02/01/Superpowers-Tutorial-Series-Part-One-Getting-Started.aspx)
 
+![](http://i.imgur.com/tj6v33c.png)
 ## Global Game Jam improvements
 
 We spent the week end doing the Global Game Jam, giving us a great opportunity to find and fix many bugs. As a result, the following was fixed or improved:
