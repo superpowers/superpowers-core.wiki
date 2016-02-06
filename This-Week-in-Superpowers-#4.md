@@ -8,7 +8,7 @@ Superpowers is [an open source HTML5 2D+3D game maker](http://superpowers-html5.
 ## Community news
 
  * On Friday night, [Lumberjack Jacques and the Ritual of Doom](http://sparklinlabs.itch.io/lumberjack) was awarded one of the three jury's choice awards at the Global Game Jam Playtime in Strasbourg. @NoDevAtAll have [pictures of the event](https://twitter.com/nodevatall).
- * ...
+ * Shqiptar is working on [Delaunay triangulation for a navigation mesh system](https://twitter.com/Malaj_Alexandre/status/696037160487690240)
 
 ## Making our work on Superpowers sustainable
 
