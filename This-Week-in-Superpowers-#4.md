@@ -8,6 +8,17 @@ Superpowers is [an open source HTML5 2D+3D game maker](http://superpowers-html5.
 ## Community news
 
  * On Friday night, [Lumberjack Jacques and the Ritual of Doom](http://sparklinlabs.itch.io/lumberjack) was awarded one of the three jury's choice awards at the Global Game Jam Playtime in Strasbourg. @NoDevAtAll have [pictures of the event](https://twitter.com/nodevatall).
+ * ...
+
+## Making our work on Superpowers sustainable
+
+It's been a year and a half since we (Bilou, Pixel-boy and Elisée) started working on Superpowers. Thanks to generous support from the community [on Patreon](https://www.patreon.com/SparklinLabs) and during early access on Gumroad, we've been able to do it full-time so far. But with our current financial situation, we can't afford to keep going like that for much longer.
+
+So we've been looking for work on the side, to be able to continue this awesome beast of a project... and: good news! Bilou and Elisée have found long-term gigs and Pixel-boy will be doing some contract work soon.
+
+What does that mean? Well, we'll definitely have less time to spend on Superpowers every week. Buuuuut! now we don't have to worry so much about making rent every month, and it's remote work with a pretty flexible schedule so, short of being paid to work on Superpowers itself full-time, it's the best outcome we could hope for!
+
+Thanks again to everyone supporting us. We'll do our very best to keep earning it by releasing cool open source stuff! :)
 
 ## Pull requests and other development news
 
