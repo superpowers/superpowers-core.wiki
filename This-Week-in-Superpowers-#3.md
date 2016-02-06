@@ -31,6 +31,20 @@ We spent the week end doing the Global Game Jam, giving us a great opportunity t
  * [A bug with shaders in SpriteRenderer.setColor was fixed](https://github.com/superpowers/superpowers-game/commit/b2d632e6e77fdd9ba6d07029900967d4e1a6535d)
  * When picking actors with the mouse in the scene editor, clicking again will now [cycle through all hovered actors!](https://github.com/superpowers/superpowers-game/commit/01901bbcf5fef9f333bfaf7ee6a0c58b33ce2287)
 
+## Next release?
+
+We've been delaying the next release a bit because we're getting close to a first version of the redesigned launcher.
+
+Instead of having a Superpowers v0.20 release that includes the launcher, the server and Superpowers Game, we'll be splitting them into:
+
+ * Superpowers Launcher v1.0: a platform-specific package including Electron
+ * Superpowers Server v1.0: a small platform-independent package
+ * Superpowers Game v1.0: also a small platform-independent package
+
+Going forward, you'll only have to redownload the launcher from the website from time to time. The server and Superpowers Game (as well as other systems you might want to install) will be downloaded and checked for updates automatically.
+
+By splitting them up, we'll have smaller downloads and faster release cycles. But before that, we need to finish up all that work.
+
 ## Pull requests and other development news
 
  * AgileJoshua submitted initial Swedish translations [for Superpowers](https://github.com/superpowers/superpowers/pull/100) and [Superpowers Game](https://github.com/superpowers/superpowers-game/pull/63)
