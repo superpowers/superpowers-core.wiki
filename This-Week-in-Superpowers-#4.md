@@ -9,7 +9,10 @@ Superpowers is [an open source HTML5 2D+3D game maker](http://superpowers-html5.
 
  * On Friday night, [Lumberjack Jacques and the Ritual of Doom](http://sparklinlabs.itch.io/lumberjack) was awarded one of the three jury's choice awards at the Global Game Jam Playtime in Strasbourg. @NoDevAtAll have [pictures of the event](https://twitter.com/nodevatall).
  * Shqiptar is working on [Delaunay triangulation for a navigation mesh system](https://twitter.com/Malaj_Alexandre/status/696037160487690240)
- * [More progress](https://twitter.com/ThePixelRobin/status/695812663444533248) on ThePixelRobin's 3D boat game
+ * [More](https://twitter.com/ThePixelRobin/status/695812663444533248) [cool](https://twitter.com/ThePixelRobin/status/696926911793123328) [GIFs](https://twitter.com/ThePixelRobin/status/696073129060249600) on ThePixelRobin's 3D boat game
+ * ShadowTzu made [Magic Bag](http://gamejolt.com/games/magic-bag/124002) for the GameJolt GDC Jam
+ * GameFromScratch released [part 3 of their Superpowers tutorial series](https://twitter.com/gamefromscratch/status/697106999675351042)
+ * LukeLanFaust's rhythm game [is progressing nicely!](https://twitter.com/LukeLanFaust/status/697171198736601092)
 
 ## Making our work on Superpowers sustainable
 
@@ -20,6 +23,10 @@ So we've been looking for work on the side, to be able to continue this awesome 
 What does that mean? Well, we'll definitely have less time to spend on Superpowers every week. Buuuuut! now we don't have to worry so much about making rent every month, and it's remote work with a pretty flexible schedule so, short of being paid to work on Superpowers itself full-time, it's the best outcome we could hope for!
 
 Thanks again to everyone supporting us. We'll do our very best to keep earning it by releasing cool open source stuff! :)
+
+## Launcher work
+
+https://twitter.com/SuperpowersDev/status/697251393757954048
 
 ## Pull requests and other development news
 
