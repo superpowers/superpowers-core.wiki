@@ -12,6 +12,7 @@ Superpowers is [an open source HTML5 2D+3D game maker](http://superpowers-html5.
  * [More](https://twitter.com/ThePixelRobin/status/695812663444533248) [cool](https://twitter.com/ThePixelRobin/status/696926911793123328) [GIFs](https://twitter.com/ThePixelRobin/status/696073129060249600) on ThePixelRobin's 3D boat game
  * ShadowTzu made [Magic Bag](http://gamejolt.com/games/magic-bag/124002) for the GameJolt GDC Jam
  * GameFromScratch released [part 3 of their Superpowers tutorial series](https://twitter.com/gamefromscratch/status/697106999675351042)
+ * Michael Seyne has started [a series of tutorials with free assets and source projects](http://itch.io/t/15844/superpowers-tutorial-1-pong)
  * LukeLanFaust's rhythm game [is progressing nicely!](https://twitter.com/LukeLanFaust/status/697171198736601092)
 
 ## Making our work on Superpowers sustainable
