@@ -26,17 +26,29 @@ What does that mean? Well, we'll definitely have less time to spend on Superpowe
 
 Thanks again to everyone supporting us. We'll do our very best to keep earning it by releasing cool open source stuff! :)
 
-## Launcher work
+## Work on the desktop app
 
-https://twitter.com/SuperpowersDev/status/697251393757954048
+The launcher has been renamed "desktop app" since it's becoming more than a simple launcher.
+
+There's now a splashscreen during which the app will check for updates automatically.
+
+[![](http://i.imgur.com/fjVk2GV.gif)](https://twitter.com/SuperpowersDev/status/697251393757954048)
+
+There were various other improvements, [check out the master branch](https://github.com/superpowers/superpowers-app/commits/master) for commits.
+
+Up next is getting the app to automatically install Superpowers Core (server/client stuff) and systems, then adding the user interface for managing your local server! We're getting close to something that can be released...
+
+## Upgrading to latest Node.js!
+
+We're now [building](https://github.com/superpowers/superpowers/commit/fc8f6dea0c7592d35423cf503d437fa7f3a966e0) and [recommending](https://github.com/superpowers/docs.superpowers-html5.com/commit/63db98e97622f490737a7587f9cdef367d97e27c) that developers build Superpowers with the latest version of Node.js, the 5.x series.
+
+As it turns out, Electron is already shipping with it so we were already (unknowingly) extensively testing it. So might as well run with it everywhere!
 
 ## Pull requests and other development news
 
-...
+We've had a very busy week with our new jobs so we didn't get the chance to review many pull requests. Next week we'll be away from home for the Superpowers workshops in Brest, so pull requests might linger for a little while longer. Sorry!
 
-In other news:
-
-...
+ * @FlorentPoujol [fixed](https://github.com/superpowers/superpowers-game/pull/68) a recent Superpowers Game text input fix that introduced a bug
 
 ## Help wanted! ^_^
 
