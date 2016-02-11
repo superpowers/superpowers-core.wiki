@@ -14,7 +14,7 @@ Superpowers is [an open source HTML5 2D+3D game maker](http://superpowers-html5.
  * GameFromScratch released [part 3 of their Superpowers tutorial series](https://twitter.com/gamefromscratch/status/697106999675351042)
  * Michael Seyne has started [a series of tutorials with free assets and source projects](http://itch.io/t/15844/superpowers-tutorial-1-pong)
  * LukeLanFaust's rhythm game [is progressing nicely!](https://twitter.com/LukeLanFaust/status/697171198736601092)
- * Next week, [Sparklin Labs](https://twitter.com/SparklinLabs) will be in Brest, France [for Superpowers workshops](http://www.plguerin.fr/wp-content/uploads/f%C3%A9vrierjeunesseinternet1.jpg). Expect some livestreaming!
+ * Next week, [Sparklin Labs](https://twitter.com/SparklinLabs) will be in Brest, France [for Superpowers workshops](http://www.plguerin.fr/wp-content/uploads/f%C3%A9vrierjeunesseinternet1.jpg) with [the Cosmic Cats](http://leschatscosmiques.net/stockage/mewsletters/2016-02-fevrier.html). Expect some livestreaming!
 
 ## Making our work on Superpowers sustainable
 
