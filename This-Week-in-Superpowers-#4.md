@@ -46,7 +46,7 @@ As it turns out, Electron is already shipping with it so we were already (unknow
 
 ## Pull requests and other development news
 
-We've had a very busy week with our new jobs so we didn't get the chance to review many pull requests. Next week we'll be away from home for the Superpowers workshops in Brest, so pull requests might linger for a little while longer. Sorry!
+We've had a very busy week with our new jobs as well as work on the desktop app so we didn't get the chance to review many pull requests. Next week we'll be away from home for the Superpowers workshops in Brest, so pull requests might linger for a little while longer. Sorry!
 
  * @FlorentPoujol [fixed](https://github.com/superpowers/superpowers-game/pull/68) a recent Superpowers Game text input fix that introduced a bug
 
