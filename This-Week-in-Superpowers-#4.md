@@ -16,6 +16,8 @@ Superpowers is [an open source HTML5 2D+3D game maker](http://superpowers-html5.
  * LukeLanFaust's rhythm game [is progressing nicely!](https://twitter.com/LukeLanFaust/status/697171198736601092)
  * Next week, [Sparklin Labs](https://twitter.com/SparklinLabs) will be in Brest, France [for Superpowers workshops](http://www.plguerin.fr/wp-content/uploads/f%C3%A9vrierjeunesseinternet1.jpg) with [the Cosmic Cats](http://leschatscosmiques.net/stockage/mewsletters/2016-02-fevrier.html). Expect some livestreaming!
 
+To be featured, make sure to tweet with the #SuperpowersHTML5 hashtag!
+
 ## Making our work on Superpowers sustainable
 
 It's been a year and a half since we (Bilou, Pixel-boy and Elisée) started working on Superpowers. Thanks to generous support from the community [on Patreon](https://www.patreon.com/SparklinLabs) and during early access on Gumroad, we've been able to do it full-time so far. But with our current financial situation, we can't afford to keep going like that for much longer.
