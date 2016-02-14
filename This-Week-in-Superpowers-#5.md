@@ -8,6 +8,7 @@ Superpowers is [an open source HTML5 2D+3D game maker](http://superpowers-html5.
 ## Community news
 
  * Luke Lan Faust has shared a couple tutorials for [Getting clipboard data](http://itch.io/t/16097/tip-getting-clipboard-data) and [getting mouse/touch position in world space with rays](https://itch.io/t/16026/tip-mouse-touch-positions-in-world-space-supinputray-example)
+ * @StuffBySpencer [released a theme for the text editor](https://twitter.com/StuffBySpencer/status/698844490304323586)
 
 ## ...
 
