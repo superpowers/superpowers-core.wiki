@@ -21,6 +21,8 @@ Last week, Sparklin Labs was invited in Brest by [the Cosmikats](https://twitter
 
 ![](http://i.imgur.com/oOr4DdY.png)
 
+We had a ton of fun and it was awesome to see younglings discovering the various aspects of making a game. Thanks again to Alice and the PL Guérin for having us!
+
 ## Pull requests and other development news
 
  * nabor [fixed creating a new plugin](https://github.com/superpowers/superpowers-core/pull/111) using `node server init system:author/plugin`
