@@ -15,7 +15,9 @@ Superpowers is [an open source HTML5 2D+3D game maker](http://superpowers-html5.
 
 ![](https://pbs.twimg.com/media/Cbsgg4aXIAcIpV9.png)
 
-## Teaching gamedev and programming to teenagers with Superpowers
+## Teaching gamedev to teenagers with Superpowers
+
+(alternate title: :turtle: "Teenage Mutant Ninja Gamedevs" :video_game:)
 
 Last week, Sparklin Labs was invited in Brest by [the Cosmikats](https://twitter.com/cosmikats) for Superpowers gamedev workshops with 10 teenagers who had never made a game before! Check out [some of the games that were created](https://cosmikats.itch.io/) and the [2-minute news report that aired on Breton TV](https://www.youtube.com/watch?v=P4z5KYKzCTs).
 
