@@ -9,8 +9,8 @@ For general Superpowers help, check out the [documentation](http://docs.superpow
 
 ## This Week in Superpowers!
 
- * [[This Week in Superpowers #5]] — 2016-02-21
- * [[This Week in Superpowers #4]] — 2016-02-11
- * [[This Week in Superpowers #3]] — 2016-02-04
- * [[This Week in Superpowers #2]] — 2016-01-28
- * [[This Week in Superpowers #1]] — 2016-01-21
+ * [[This Week in Superpowers #5]] — Teenage Mutant Ninja Gamedevs (2016-02-21)
+ * [[This Week in Superpowers #4]] — Sustainability (2016-02-11)
+ * [[This Week in Superpowers #3]] — Post-Global Game Jam (2016-02-04)
+ * [[This Week in Superpowers #2]] — Drag'n'drop in scenes (2016-01-28)
+ * [[This Week in Superpowers #1]] — First edition (2016-01-21)
