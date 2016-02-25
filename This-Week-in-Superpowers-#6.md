@@ -8,7 +8,7 @@ Superpowers is [an open source HTML5 2D+3D game maker](http://superpowers-html5.
 ## Community news
 
  * Michael Seyene released [part 3 of his Superpowers tutorial series: Super Sokoban](https://itch.io/t/16938/superpowers-tutorial-3-sokoban)
- * ...
+ * Reza Rezqya Akbar released [a shooter made with Superpowers](https://twitter.com/reopucino/status/702895353666768896) for One Game A Month.
 
 ## ...
 
