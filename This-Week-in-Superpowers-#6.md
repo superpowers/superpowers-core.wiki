@@ -1,4 +1,4 @@
-Covering the week of 2016-02-19 to 2016-02-25.
+Covering the week of 2016-02-22 to 2016-02-27.
 
 ![](http://i.imgur.com/4tUW139.png)
 
