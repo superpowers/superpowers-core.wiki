@@ -14,7 +14,7 @@ Superpowers is [an open source HTML5 2D+3D game maker](http://superpowers-html5.
 
 ## Server settings in the redesigned app
 
-The server settings tab is shaping up. Being able to manage systems and plugins from the app is one of the last big pieces left before the release.
+The server settings tab is shaping up. Being able to manage systems and plugins from the app is one of the last big pieces left before the release of the new app.
 
 ![](http://i.imgur.com/AtbS3kb.png)
 
