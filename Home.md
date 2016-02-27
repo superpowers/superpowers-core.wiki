@@ -9,7 +9,7 @@ For general Superpowers help, check out the [documentation](http://docs.superpow
 
 ## This Week in Superpowers!
 
- * [[This Week in Superpowers #6]] — Server settings (2016-02-27)
+ * [[This Week in Superpowers #6]] — First milestone (2016-02-27)
  * [[This Week in Superpowers #5]] — Teenage Mutant Ninja Gamedevs (2016-02-21)
  * [[This Week in Superpowers #4]] — Sustainability (2016-02-11)
  * [[This Week in Superpowers #3]] — Post-Global Game Jam (2016-02-04)
