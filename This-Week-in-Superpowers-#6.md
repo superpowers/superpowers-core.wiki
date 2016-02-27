@@ -17,13 +17,13 @@ Superpowers is [an open source HTML5 2D+3D game maker](http://superpowers-html5.
 
 The server settings tab is shaping up. Being able to manage systems and plugins from the app is one of the last big pieces left before the release of the new app.
 
-![](http://i.imgur.com/AtbS3kb.png)
+[![](http://i.imgur.com/AtbS3kb.png)](http://i.imgur.com/AtbS3kb.png)
 
 ## Community chat
 
 The built-in community chat (based on IRC) has gotten a lot of improvements, it now supports multiple channels, clickable links, notifications and more.
 
-![](http://i.imgur.com/AyKSRez.png)
+[![](http://i.imgur.com/AyKSRez.png)](http://i.imgur.com/AyKSRez.png)
 
 ## Pull requests and other development news
 
