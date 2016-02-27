@@ -28,6 +28,11 @@ The built-in community chat (based on IRC) has gotten a lot of improvements, it 
 
 We're still behind on PR reviews as we're focusing on finishing the first version of the redesigned Superpowers app in the short term. Thanks for your continued patience!
 
+ * Superpowers [was updated to TypeScript 1.8](https://github.com/superpowers/superpowers-core/commit/2ee3d56f9bcbc59199568f474ccc067b1ea36ac7)
+ * A [helper function `SupClient.readFile`](https://github.com/superpowers/superpowers-core/commit/87e74627dbfc259b02910fa26280e14a9e74e406) was added for reading files submitted by the user through drag'n'drop or `<input type="file>`. It is [used in Superpowers Game already](https://github.com/superpowers/superpowers-game/commit/10c8d7ca8837291ee5cbbc86679e0f5725bc30b3).
+ * `npm run build` [now accepts negative filters](https://github.com/superpowers/superpowers-core/commit/9ab29ab50f651be8734b8921dda0a7c9e90c3ea4)
+ * [Huge refactoring of component updaters](https://github.com/superpowers/superpowers-game/commit/3e9e1f2d51edbe83e0c35cf833fb6a791cfd6895) in Superpowers Game
+
 ## Help wanted! ^_^
 
 There are lots of issues in the various repositories for planned features or bugs to fix. We'd love your help so if something tickles your fancy, comment and ask for guidance if needed. We'll be happy to get you up to speed!
