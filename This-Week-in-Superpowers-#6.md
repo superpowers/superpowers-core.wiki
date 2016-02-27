@@ -7,12 +7,22 @@ Superpowers is [an open source HTML5 2D+3D game maker](http://superpowers-html5.
 
 ## Community news
 
- * Michael Seyene released [part 3 of his Superpowers tutorial series: Super Sokoban](https://itch.io/t/16938/superpowers-tutorial-3-sokoban)
+ * Michael Seyne released [part 3 of his Superpowers tutorial series: Super Sokoban](https://itch.io/t/16938/superpowers-tutorial-3-sokoban)
  * Reza Rezqya Akbar released [a shooter made with Superpowers](https://twitter.com/reopucino/status/702895353666768896) for One Game A Month.
+ * ThePixelRobin [wants to know if he should continue his game](https://twitter.com/ThePixelRobin/status/703065746079744000). TELL HIM HE SHOULD.
+ * We [passed our first milestone on Patreon!](https://twitter.com/SparklinLabs/status/701402380043214848)
 
-## ...
+## Server settings in the redesigned app
 
-...
+The server settings tab is shaping up. Being able to manage systems and plugins from the app is one of the last big pieces left before the release.
+
+![](http://i.imgur.com/AtbS3kb.png)
+
+## Community chat
+
+The built-in community chat (based on IRC) has gotten a lot of improvements, it now supports multiple channels, clickable links, notifications and more.
+
+![](http://i.imgur.com/AyKSRez.png)
 
 ## Pull requests and other development news
 
