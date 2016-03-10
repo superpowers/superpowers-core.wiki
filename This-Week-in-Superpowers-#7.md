@@ -16,3 +16,17 @@ Superpowers is [an open source HTML5 2D+3D game maker](http://superpowers-html5.
  * Michael Savchuk is still [working on cool stuff with boats](https://twitter.com/thePixelrobin/status/705982846649798656) and [sailing](https://twitter.com/thePixelrobin/status/705803951694680064) :D
  * Studio pamplemousse is [working on a multiplayer 2D space shooter](https://twitter.com/TheTitim/status/707626576297521153)
  * MadCat's [game project got a new environment](https://twitter.com/Stralke/status/703717450383298562)
+
+## Development news
+
+No major new features over the last couple of weeks, but quite a bit of groundwork, clean up and bugfixes.
+
+ * A new `toolbar.css` stylesheet has been made available to all editors in SupClient, for styling toolbars like the one found in the model editor.
+ * Automated Travis deployment for Superpowers Core was added (not yet tested)
+ * Superpowers Game
+  * ArcadePhysics 2D got a couple bugfixes for tilemaps
+  * Lots of [clean up](https://github.com/superpowers/superpowers-game/commit/914f6c01e81b7c836132a92cc2f06163c334782f)
+  * Component updaters [now expect asset subscribers in their constructor](https://github.com/superpowers/superpowers-game/commit/3e9e1f2d51edbe83e0c35cf833fb6a791cfd6895) rather than a bunch of callback
+  * [Scenes can be dropped in prefab fields again](https://github.com/superpowers/superpowers-game/commit/d1ce643b7a22ea7d393bef1fe6032a1dcf2720d1)
+  * Fixed [a few acquired resources not being released afterwards](https://github.com/superpowers/superpowers-game/commit/112b087bb99464fa9895f9a82e3d22aa3f7ab912)
+  * Various other bugfixes
