@@ -23,6 +23,7 @@ No major new features over the last couple of weeks, but quite a bit of groundwo
 
  * A new `toolbar.css` stylesheet has been made available to all editors in SupClient, for styling toolbars like the one found in the model editor.
  * Automated Travis deployment for Superpowers Core was added (not yet tested)
+ * Various minor improvements and fixes
  * Superpowers Game
   * ArcadePhysics 2D got a couple bugfixes for tilemaps
   * Lots of [clean up](https://github.com/superpowers/superpowers-game/commit/914f6c01e81b7c836132a92cc2f06163c334782f)
