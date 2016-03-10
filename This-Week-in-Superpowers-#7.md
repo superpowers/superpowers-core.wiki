@@ -8,7 +8,7 @@ Superpowers is [an open source HTML5 2D+3D game maker](http://superpowers-html5.
 ## Community news
 
  * Shadow Tzu wrote a tutorial for [publishing a mobile Superpowers game with the latest version of Intel XDK](http://www.tzu3d.com/tutorials/Superpowers/tuto-1-Intel%20XDK.html)
- * Miguelito started [playing around with Superpowers](https://twitter.com/wtfmig/status/707855432266739712), mainky [squishy squishy chickens](https://twitter.com/wtfmig/status/707887572807229441
+ * Miguelito started [playing around with Superpowers](https://twitter.com/wtfmig/status/707855432266739712), mainly [squishy squishy chickens](https://twitter.com/wtfmig/status/707887572807229441)
  * Antarka is [getting ready to release SupraBomba v1](https://twitter.com/Team_antarka/status/707657708330156032)
  * Luke Lan Faust's rhythm game is [looking better every week!](https://twitter.com/LukeLanFaust/status/705184044179333120)
  * We've [sent out a couple Leonard plushies](https://twitter.com/SparklinLabs/status/705123990034055170) to some of our [Patreon supporters](https://www.patreon.com/SparklinLabs)
