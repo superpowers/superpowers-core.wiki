@@ -7,9 +7,14 @@ Superpowers is [an open source HTML5 2D+3D game maker](http://superpowers-html5.
 
 ## Community news
 
- * 
+ * Liam Brocklehurst is [working on a beat-them-up](https://twitter.com/LBrocklehurst/status/709083380692946944)
+ * We livestreamed ourselves creating a Pac-man-like! Check out [the game](https://sparklinlabs.itch.io/pac-man-like), its [source project](https://github.com/superpowers-extra/pac-man-like-game) and [the VOD in English!](https://twitter.com/SuperpowersDev/status/709080371586048001)
 
 To be featured, make sure to tweet with the [#SuperpowersHTML5 hashtag](https://twitter.com/hashtag/SuperpowersHTML5)!
+
+## New asset pack!
+
+...
 
 ## Development news
 
