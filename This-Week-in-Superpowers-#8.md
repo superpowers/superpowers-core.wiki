@@ -7,6 +7,8 @@ Superpowers is [an open source HTML5 2D+3D game maker](http://superpowers-html5.
 
 ## Community news
 
+[![](http://i.imgur.com/cWPCchh.png)](https://twitter.com/LBrocklehurst/status/709083380692946944)
+
  * Liam Brocklehurst is [working on a beat-them-up](https://twitter.com/LBrocklehurst/status/709083380692946944)
  * Miguelito adds [shadows](https://twitter.com/wtfmig/status/709663594942566400), [different weapons](https://twitter.com/wtfmig/status/709667544227950596) and [a shield](https://twitter.com/wtfmig/status/709672407896752128) to his chicken combat project
  * Michael Savchuk is [redesigning the ship](https://twitter.com/thePixelrobin/status/709561280848236544) for his boat game
@@ -15,6 +17,8 @@ Superpowers is [an open source HTML5 2D+3D game maker](http://superpowers-html5.
  * We livestreamed ourselves creating a Pac-man-like! Check out [the game](https://sparklinlabs.itch.io/pac-man-like), its [source project](https://github.com/superpowers-extra/pac-man-like-game) and [the VOD in English!](https://twitter.com/SuperpowersDev/status/709080371586048001)
 
 To be featured, make sure to tweet with the [#SuperpowersHTML5 hashtag](https://twitter.com/hashtag/SuperpowersHTML5)!
+
+[![](https://github.com/superpowers-extra/pac-man-like-game/raw/master/preview.png)](https://github.com/superpowers-extra/pac-man-like-game)
 
 ## New asset pack!
 
@@ -33,4 +37,6 @@ The asset creation dialog now has a title and icons for each asset type. Other d
  * `SupClient.html()` was added to make dialog and component editor UI code shorter and sweeter. See [SupClient/typings/SupClient.html.d.ts](https://github.com/superpowers/superpowers-core/blob/6d92792a07f3b5371d49163f9fa2bb559f35e9a1/SupClient/typings/SupClient.html.d.ts) and [SupClient/src/html.ts](https://github.com/superpowers/superpowers-core/blob/6d92792a07f3b5371d49163f9fa2bb559f35e9a1/SupClient/src/html.ts)
  * We got started [on locking to avoid race conditions for long-running async operations](https://github.com/superpowers/superpowers-core/commit/8c03c9113f1b849f6693552192f78939c8467a9a) (see [#64](https://github.com/superpowers/superpowers-core/issues/67))
  * [Editor toolbars have been redesigned](https://github.com/superpowers/superpowers-core/commit/cf9552d262f1a226495ca4b1af7b893cab484d9d) (screenshot soon!)
- * Work is continuing on the app. Here's [an ugly mockup of the home screen](http://i.imgur.com/zoPZqtX.png) which shows how it could be organized.
+ * Work is continuing on the app. Here's [a quick and dirty mockup of the home screen](http://i.imgur.com/zoPZqtX.png) which shows how it could be organized.
+
+![](http://i.imgur.com/zoPZqtX.png)
