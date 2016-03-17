@@ -18,6 +18,12 @@ To be featured, make sure to tweet with the [#SuperpowersHTML5 hashtag](https://
 
 ...
 
-## Development news
+## Redesigned asset creation dialog
+
+...
+
+![](http://i.imgur.com/svQ39K1.png)
+
+## Other development news
 
  * `SupClient.html()` was added to make dialog and component editor UI code shorter and sweeter. See [SupClient/typings/SupClient.html.d.ts](https://github.com/superpowers/superpowers-core/blob/6d92792a07f3b5371d49163f9fa2bb559f35e9a1/SupClient/typings/SupClient.html.d.ts) and [SupClient/src/html.ts](https://github.com/superpowers/superpowers-core/blob/6d92792a07f3b5371d49163f9fa2bb559f35e9a1/SupClient/src/html.ts)
