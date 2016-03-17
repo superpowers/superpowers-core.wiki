@@ -11,6 +11,7 @@ Superpowers is [an open source HTML5 2D+3D game maker](http://superpowers-html5.
  * Miguelito adds [shadows](https://twitter.com/wtfmig/status/709663594942566400), [different weapons](https://twitter.com/wtfmig/status/709667544227950596) and [a shield](https://twitter.com/wtfmig/status/709672407896752128) to his chicken combat project
  * Michael Savchuk is [redesigning the ship](https://twitter.com/thePixelrobin/status/709561280848236544) for his boat game
  * Nattack is [working on a top-down medieval shooting game](https://twitter.com/NattackProg/status/710505016919007232)
+ * Michael Seyne is [finishing up a 3D top-down space shooter tutorial game](https://twitter.com/MichaelSeyne/status/710036242436587520)
  * We livestreamed ourselves creating a Pac-man-like! Check out [the game](https://sparklinlabs.itch.io/pac-man-like), its [source project](https://github.com/superpowers-extra/pac-man-like-game) and [the VOD in English!](https://twitter.com/SuperpowersDev/status/709080371586048001)
 
 To be featured, make sure to tweet with the [#SuperpowersHTML5 hashtag](https://twitter.com/hashtag/SuperpowersHTML5)!
