@@ -9,6 +9,7 @@ For general Superpowers help, check out the [documentation](http://docs.superpow
 
 ## This Week in Superpowers!
 
+ * [[This Week in Superpowers #8]] — New asset pack: Ninja Adventure part 2! (2016-03-17)
  * [[This Week in Superpowers #7]] — A very long week (2016-03-10)
  * [[This Week in Superpowers #6]] — First Patreon milestone (2016-02-27)
  * [[This Week in Superpowers #5]] — Teenage Mutant Ninja Gamedevs (2016-02-21)
