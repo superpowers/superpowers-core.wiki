@@ -21,6 +21,8 @@ We skipped a few weeks but we're back. Enjoy!
 
 ## Development news
 
+We've only got [a few more tasks](https://github.com/superpowers/superpowers-app/milestones/v1.0) before the new Superpowers app can be released.
+
 [![](https://pbs.twimg.com/media/CeRxPf1UYAABaIa.jpg:large)](https://twitter.com/SuperpowersDev/status/712819153174978560)
 
  * [Welcome dialog when starting up for the first time](https://twitter.com/SuperpowersDev/status/712819153174978560)
