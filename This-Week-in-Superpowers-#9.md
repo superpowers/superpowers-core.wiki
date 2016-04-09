@@ -29,5 +29,5 @@ We skipped a few weeks but we're back. Enjoy!
  * The server's command line has been [refactored](https://github.com/superpowers/superpowers-core/commit/a483037f3def7b24ebd4784d75e9e56c90c58404) and improved to [report progress when installing / updating a system or plugin](https://github.com/superpowers/superpowers-core/commit/d736c3cd6250e863153e763afc3c46d71d86312b)
  * Number fields [now have their content selected on focus](https://github.com/superpowers/superpowers-core/commit/26b9d34ae241f18eb615b09bb8ca69c2e0eef6cc). Great to quickly edit positions.
  * [`SupClient.setupHotkeys` is being phased out](https://github.com/superpowers/superpowers-game/commit/bf405b566b9b491a0e345c6c82919a880f698414): hotkeys are now automatically registered in your editors!
- * In Superpowers Game, you can now [focus an actor by double-clicking on it](https://github.com/superpowers/superpowers-game/commit/94070ceead19e04a7c8d222a4eed5eb87797f976) in tree view or viewport
+ * In Superpowers Game, you can now [focus an actor by double-clicking on it](https://github.com/superpowers/superpowers-game/commit/94070ceead19e04a7c8d222a4eed5eb87797f976)
  * Looots of translation updates have been merged. Thanks y'all!
