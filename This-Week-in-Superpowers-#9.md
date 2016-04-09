@@ -23,7 +23,7 @@ We skipped a few weeks but we're back. Enjoy!
 
 We've only got [a few more tasks](https://github.com/superpowers/superpowers-app/milestones/v1.0) before the new Superpowers app can be released.
 
-[![](https://pbs.twimg.com/media/CeRxPf1UYAABaIa.jpg:large)](https://twitter.com/SuperpowersDev/status/712819153174978560)
+Here's what's been happening lately:
 
  * [Welcome dialog when starting up for the first time](https://twitter.com/SuperpowersDev/status/712819153174978560)
  * [Connection status and retry button when joining a server](https://twitter.com/SuperpowersDev/status/717549905418592257)
@@ -33,3 +33,5 @@ We've only got [a few more tasks](https://github.com/superpowers/superpowers-app
  * [`SupClient.setupHotkeys` is being phased out](https://github.com/superpowers/superpowers-game/commit/bf405b566b9b491a0e345c6c82919a880f698414): hotkeys are now automatically registered in your editors!
  * In Superpowers Game, you can now [focus an actor by double-clicking on it](https://github.com/superpowers/superpowers-game/commit/94070ceead19e04a7c8d222a4eed5eb87797f976)
  * Looots of translation updates have been merged. Thanks y'all!
+
+[![](https://pbs.twimg.com/media/CeRxPf1UYAABaIa.jpg:large)](https://twitter.com/SuperpowersDev/status/712819153174978560)
