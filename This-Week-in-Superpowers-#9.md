@@ -17,6 +17,8 @@ We skipped a few weeks but we're back. Enjoy!
   * VODs: [Superpowers Dev Stream #1](https://www.youtube.com/watch?v=hOgz2hdIE7o) and [Dev Stream #2](https://www.youtube.com/watch?v=L_4M4kp0FOs)
  * We released [a video of Rogventure](https://www.youtube.com/watch?v=L_4M4kp0FOs), an abandoned prototype for a multiplayer roguelike we worked on a few months ago. The full source code is being made available [to our patrons on Patreon](https://patreon.com/SparklinLabs).
 
+To be featured, make sure to tweet with the [#SuperpowersHTML5 hashtag](https://twitter.com/hashtag/SuperpowersHTML5)!
+
 [![](https://mseyne.gitbooks.io/super-pacman/content/en/img/ch0/080416-1.png)](https://mseyne.gitbooks.io/super-pacman/content/en/ch0.html)
 
 ## Development news
