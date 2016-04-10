@@ -7,7 +7,7 @@ Superpowers is [an open source HTML5 2D+3D game maker](http://superpowers-html5.
 
 ## Community news
 
- * ...
+ * The Superpowers documentation is [being translated into Russian](http://sup.pajamdev.ru/) by passazhir
 
 To be featured, make sure to tweet with the [#SuperpowersHTML5 hashtag](https://twitter.com/hashtag/SuperpowersHTML5)!
 
