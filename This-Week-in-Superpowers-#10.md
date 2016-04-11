@@ -18,3 +18,5 @@ To be featured, make sure to tweet with the [#SuperpowersHTML5 hashtag](https://
    * Basic support for groups and masks
    * Allow setting number of segments on cylinders
  * Merged [support for opacity in the font editor by w84miracle](https://github.com/superpowers/superpowers-game/pull/94)
+ * Server tabs and project windows in the redesigned app [no longer have full access to Electron APIs](https://github.com/superpowers/superpowers-app/issues/27). Instead, a limited number of explicitly-exposed functions are made available through the new global `SupApp`.
+ * Opening an asset in a new window now opens a full-blown project window with tabs and a collapsed sidebar.
