@@ -14,7 +14,7 @@ We skipped a few weeks but we're back. Enjoy!
  * He is now [working on a Pac-man clone](https://twitter.com/MichaelSeyne/status/718763795313729536) ([based on our live workshop](https://www.youtube.com/watch?v=wX-FbuR3hKA)) and detailing the process in depth [in his development log](https://mseyne.gitbooks.io/super-pacman/content/en/ch0.html)
  * Luke Lan Faust released [some free button assets](https://twitter.com/LukeLanFaust/status/711258445102448640)
  * We're now doing semi-regular development livestreams in English [on Twitch](https://twitch.tv/SparklinLabs).
-  * VODs: [Superpowers Dev Stream #1](https://www.youtube.com/watch?v=hOgz2hdIE7o) and [Dev Stream #2](https://www.youtube.com/watch?v=L_4M4kp0FOs)
+  * VODs: [Superpowers Dev Stream #1](https://www.youtube.com/watch?v=hOgz2hdIE7o) and [Dev Stream #2](https://www.youtube.com/watch?v=c4L6Q2XG8IQ)
  * We released [a video of Rogventure](https://www.youtube.com/watch?v=L_4M4kp0FOs), an abandoned prototype for a multiplayer roguelike we worked on a few months ago. The full source code is being made available [to our patrons on Patreon](https://patreon.com/SparklinLabs).
 
 To be featured, make sure to tweet with the [#SuperpowersHTML5 hashtag](https://twitter.com/hashtag/SuperpowersHTML5)!
