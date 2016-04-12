@@ -8,6 +8,7 @@ Superpowers is [an open source HTML5 2D+3D game maker](http://superpowers-html5.
 ## Community news
 
  * The Superpowers documentation is [being translated into Russian](http://sup.pajamdev.ru/) by passazhir
+ * perplamps is [working on a top-down game for LOWREZJAM](https://twitter.com/perplamps/status/719727634905751552)
 
 To be featured, make sure to tweet with the [#SuperpowersHTML5 hashtag](https://twitter.com/hashtag/SuperpowersHTML5)!
 
