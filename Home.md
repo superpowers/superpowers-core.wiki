@@ -7,14 +7,15 @@ For general Superpowers help, check out the [documentation](http://docs.superpow
  * [Translating Superpowers](http://docs.superpowers-html5.com/en/development/translating-superpowers)
  * [Extending Superpowers](http://docs.superpowers-html5.com/en/development/extending-superpowers)
 
-## This Week in Superpowers!
+## Development news
 
- * [[This Week in Superpowers #9]] — It's not a sprint, it's a marathon (2016-04-09)
- * [[This Week in Superpowers #8]] — New asset pack: Ninja Adventure part 2! (2016-03-17)
- * [[This Week in Superpowers #7]] — A very long week (2016-03-10)
- * [[This Week in Superpowers #6]] — First Patreon milestone (2016-02-27)
- * [[This Week in Superpowers #5]] — Teenage Mutant Ninja Gamedevs (2016-02-21)
- * [[This Week in Superpowers #4]] — Sustainability (2016-02-11)
- * [[This Week in Superpowers #3]] — Post-Global Game Jam (2016-02-04)
- * [[This Week in Superpowers #2]] — Drag'n'drop in scenes (2016-01-28)
- * [[This Week in Superpowers #1]] — First edition (2016-01-21)
+ * [Superpowers News #10](https://www.patreon.com/posts/5788708) — New RPG battle system asset pack!
+ * [Superpowers News #9](https://github.com/superpowers/superpowers-core/wiki/This-Week-in-Superpowers-%239) — It's not a sprint, it's a marathon (2016-04-09)
+ * [Superpowers News #8](https://github.com/superpowers/superpowers-core/wiki/This-Week-in-Superpowers-%238) — New asset pack: Ninja Adventure part 2! (2016-03-17)
+ * [Superpowers News #7](https://github.com/superpowers/superpowers-core/wiki/This-Week-in-Superpowers-%237) — A very long week (2016-03-10)
+ * [Superpowers News #6](https://github.com/superpowers/superpowers-core/wiki/This-Week-in-Superpowers-%236) — First Patreon milestone (2016-02-27)
+ * [Superpowers News #5](https://github.com/superpowers/superpowers-core/wiki/This-Week-in-Superpowers-%235) — Teenage Mutant Ninja Gamedevs (2016-02-21)
+ * [Superpowers News #4](https://github.com/superpowers/superpowers-core/wiki/This-Week-in-Superpowers-%234) — Sustainability (2016-02-11)
+ * [Superpowers News #3](https://github.com/superpowers/superpowers-core/wiki/This-Week-in-Superpowers-%233) — Post-Global Game Jam (2016-02-04)
+ * [Superpowers News #2](https://github.com/superpowers/superpowers-core/wiki/This-Week-in-Superpowers-%232) — Drag'n'drop in scenes (2016-01-28)
+ * [Superpowers News #1](https://github.com/superpowers/superpowers-core/wiki/This-Week-in-Superpowers-%231) — First edition (2016-01-21)
