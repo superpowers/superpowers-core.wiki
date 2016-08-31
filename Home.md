@@ -9,7 +9,8 @@ For general Superpowers help, check out the [documentation](http://docs.superpow
 
 ## Development news
 
- * [Superpowers News #10](https://www.patreon.com/posts/5788708) — New RPG battle system asset pack!
+We now post [all the latest news on Patreon](https://www.patreon.com/SparklinLabs/posts). Older news:
+
  * [Superpowers News #9](https://github.com/superpowers/superpowers-core/wiki/This-Week-in-Superpowers-%239) — It's not a sprint, it's a marathon (2016-04-09)
  * [Superpowers News #8](https://github.com/superpowers/superpowers-core/wiki/This-Week-in-Superpowers-%238) — New asset pack: Ninja Adventure part 2! (2016-03-17)
  * [Superpowers News #7](https://github.com/superpowers/superpowers-core/wiki/This-Week-in-Superpowers-%237) — A very long week (2016-03-10)
